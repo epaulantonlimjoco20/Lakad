@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420">
+<defs>
+<filter id="grain"><feTurbulence baseFrequency=".55" numOctaves="3"/></filter>
+<pattern id="w" width="16" height="15" patternUnits="userSpaceOnUse"><rect width="16" height="15" fill="#246058"/><rect width="10" height="9" fill="#7ba488"/></pattern>
+<g id="tree"><path d="M0 295V159" stroke="#16423a" stroke-width="8"/><circle cy="170" r="46" fill="#58804a"/><circle cy="146" r="28" fill="#92a644"/></g>
+<g id="wheel"><circle r="34" fill="#112f2d"/><circle r="19" fill="#fff2c8"/><circle r="10" fill="#194d47"/></g>
+</defs>
+<rect width="1000" height="420" fill="#ffc37c"/>
+<circle cx="687" cy="142" r="92" fill="#fff3bf"/>
+<path fill="#fff6d8" d="M475 123q21-7 70-8 24-22 51-5l69 13M689 83q45-11 68-10 25-14 45-5l85 15"/>
+<path fill="#bd7456" d="M426 290V172h78v-20h46v26h60v-43h19v-11h24v11h12v54h48v-39h100v155Z"/>
+<path fill="url(#w)" d="M733 263V118l51-18v163M809 270V69h57v208M883 262V151h55V87l62-24v222"/>
+<path stroke="#17443e" stroke-width="5" d="M837 39V73M803 68h69M731 116l55-18"/>
+<path fill="#f9de9a" d="M482 285V160h22v-42h40v42h19v119M562 268v-82l68-52 68 52v82"/>
+<path fill="#17473e" d="M496 118l27-42 29 42M558 187l72-61 76 61h-13l-63-47-58 47M512 156v-19a11 11 0 0122 0v19M600 266v-42a30 30 0 0160 0v42"/>
+<path stroke="#17473e" stroke-width="4" d="M523 84V56m-10 10h20M630 134v-28m-9 8h18"/>
+<use href="#tree" x="970" y="47"/><use href="#tree" x="469" y="33"/>
+<path fill="#234c44" d="M0 275h1000v145H0Z"/>
+<path fill="#ffcf84" d="M0 281h1000v6H0ZM458 365h116l-28 6h-90m300-6h180l28 6H770"/>
+<g transform="translate(530 195)">
+<ellipse cx="212" cy="136" rx="205" ry="12" fill="#122f29"/>
+<path fill="#ed5125" stroke="#143831" stroke-width="5" d="M8 114V68l65-9 26-55H394V117Z"/>
+<path fill="#173934" d="M76 0h321l15 12H73Z"/>
+<path fill="#ffe9aa" d="M89 60l21-40h36v40M161 20h220v40H161Z"/>
+<path stroke="#18413d" stroke-width="9" d="M206 18v48m45-48v48m45-48v48m45-48v48"/>
+<path fill="#ffce4d" d="M7 73h386v22H7Z"/>
+<text x="154" y="90" font-family="Arial" font-size="17" font-weight="bold" letter-spacing="3" fill="#193c35">MANILA • MAKATI</text>
+<path stroke="#fff0c7" stroke-width="8" d="M0 108h50m56 0h222m44 0h33"/>
+<use href="#wheel" x="80" y="111"/><use href="#wheel" x="347" y="111"/>
+</g>
+<path d="M0 0H405Q500 201 413 420H0Z" fill="#ffedc7"/>
+<path filter="url(#grain)" opacity=".14" d="M0 0h1000v420H0Z"/>
+</svg>

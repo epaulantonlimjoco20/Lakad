@@ -1,0 +1,9 @@
+Data provided by DOTC via Sakay.ph, GTFS snapshot b7394ccd0c22e7fcc18cc6b53baa1200e99e8a87.
+https://github.com/sakayph/gtfs
+Historical transit information only. No endorsement by DOTC or Sakay.ph.
+The GTFS calendar ends 30 June 2020. See DOTC-license.md for data terms.
+Venue index derived from OpenFreeMap / OpenMapTiles, © OpenStreetMap contributors.
+The venue database in venues.json is provided under the Open Database License 1.0.
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+Local venue fallback covers nine map tiles near starter locations, dated 14 December 2026.

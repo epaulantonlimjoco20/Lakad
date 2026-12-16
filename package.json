@@ -1,0 +1,21 @@
+{
+  "name": "lakad-metro",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs --dev"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "lucide-react": "1.93.0",
+    "leaflet": "1.9.4",
+    "pbf": "4.0.2",
+    "@mapbox/vector-tile": "2.0.5"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
